@@ -1,0 +1,116 @@
+[
+  {
+    "key": "tamil_negative_critical",
+    "publication": "Daily Thanthi",
+    "language": "ta",
+    "reach_weight": 0.9,
+    "edition_date": "2026-12-17",
+    "title": "DAILY THANTHI - CHENNAI EDITION",
+    "headline": "PayU Payment Outage & RBI Regulatory Notice",
+    "ocr_text": "சென்னை: பேயூ (PayU) கட்டணத் தளத்தில் நேற்று நான்கு மணி நேரம் ஏற்பட்ட தொழில்நுட்பக் கோளாறால் ஆயிரக்கணக்கான ஆன்லைன் வணிகர்களின் பரிவர்த்தனைகள் நிறுத்தப்பட்டன. இது குறித்து இந்திய ரிசர்வ் வங்கி (RBI) விளக்கம் கேட்டு நோட்டீஸ் அனுப்பியுள்ளதாகத் தகவல்கள் தெரிவிக்கின்றன.",
+    "english_text": "Chennai: Due to a four-hour technical outage on the PayU payment platform yesterday, transactions for thousands of online merchants were halted. Reports indicate that the Reserve Bank of India (RBI) has issued a show-cause notice seeking an explanation.",
+    "brand": "PayU",
+    "match_type": "exact",
+    "sentiment": "negative",
+    "sentiment_score": -0.88,
+    "sentiment_severity": 0.95,
+    "brand_relevance": 0.95,
+    "topic": "regulatory",
+    "topic_severity": 0.9,
+    "ocr_confidence": 0.95,
+    "translation_confidence": 0.94,
+    "sentiment_reason": "Reports a major 4-hour PayU outage and an RBI regulatory notice.",
+    "evidence_quote": "பேயூ (PayU) கட்டணத் தளத்தில் நேற்று நான்கு மணி நேரம் ஏற்பட்ட தொழில்நுட்பக் கோளாறால்",
+    "summary": "A four-hour technical outage on PayU disrupted thousands of merchants in Chennai. The RBI has reportedly issued a regulatory notice seeking an explanation.",
+    "suggested_action": "Issue an immediate holding statement and brief the regulatory affairs team.",
+    "entities": {
+      "people": [],
+      "organizations": [
+        "PayU",
+        "RBI"
+      ],
+      "locations": [
+        "Chennai"
+      ]
+    },
+    "needs_review": false,
+    "png_path": "samples\\precomputed\\pages\\tamil_negative_critical.png",
+    "pdf_path": "samples\\precomputed\\pdfs\\tamil_negative_critical.pdf",
+    "annotated_path": "samples\\precomputed\\annotated\\tamil_negative_critical_annotated.png",
+    "sha256": "143af24e9e220df08b7b9c0d509ed6815a051365b31ee56fc82b79b044f00f26",
+    "bbox_px": [
+      60,
+      180,
+      720,
+      600
+    ]
+  },
+  {
+    "key": "hindi_positive_opportunity",
+    "publication": "Dainik Jagran",
+    "language": "hi",
+    "reach_weight": 0.9,
+    "edition_date": "2026-12-17",
+    "title": "DAINIK JAGRAN - MUMBAI EDITION",
+    "headline": "PayU Wins Fintech Innovation Award 2026",
+    "ocr_text": "मुंबई: डिजिटल भुगतान कंपनी पेयू (PayU) को छोटे व्यापारियों के लिए त्वरित सेटलमेंट सेवा शुरू करने पर 'फिनटेक इनोवेशन अवार्ड 2026' से सम्मानित किया गया। कंपनी ने बताया कि पिछले तिमाही में उसके नेटवर्क से 2 लाख नए दुकानदार जुड़े हैं।",
+    "english_text": "Mumbai: Digital payments company PayU was honoured with the 'Fintech Innovation Award 2026' for launching instant settlement services for small merchants. The company reported adding 200,000 new merchants to its network last quarter.",
+    "brand": "PayU",
+    "match_type": "exact",
+    "sentiment": "positive",
+    "sentiment_score": 0.91,
+    "sentiment_severity": 0.1,
+    "brand_relevance": 0.95,
+    "topic": "award",
+    "topic_severity": 0.8,
+    "ocr_confidence": 0.87,
+    "translation_confidence": 0.93,
+    "sentiment_reason": "Highlights PayU winning a major fintech award and rapid merchant growth.",
+    "evidence_quote": "पेयू (PayU) को 'फिनटेक इनोवेशन अवार्ड 2026' से सम्मानित किया गया",
+    "summary": "PayU received the Fintech Innovation Award 2026 for instant merchant settlements. The company added 200,000 new merchants in the previous quarter.",
+    "suggested_action": "Amplify this positive coverage across PR and social channels.",
+    "entities": {
+      "people": [],
+      "organizations": [
+        "PayU"
+      ],
+      "locations": [
+        "Mumbai"
+      ]
+    },
+    "needs_review": true,
+    "png_path": "samples\\precomputed\\pages\\hindi_positive_opportunity.png",
+    "pdf_path": "samples\\precomputed\\pdfs\\hindi_positive_opportunity.pdf",
+    "annotated_path": "samples\\precomputed\\annotated\\hindi_positive_opportunity_annotated.png",
+    "sha256": "194002dd279da006698055f93469e33ee6ee43ceb72d5fd6b9a9c385fcfbb285",
+    "bbox_px": [
+      60,
+      180,
+      720,
+      600
+    ]
+  },
+  {
+    "key": "hindi_decoy_no_brand",
+    "publication": "Dainik Jagran",
+    "language": "hi",
+    "reach_weight": 0.9,
+    "edition_date": "2026-12-17",
+    "title": "DAINIK JAGRAN - DELHI EDITION",
+    "headline": "Monsoon Crop Outlook Remains Strong Across North India",
+    "ocr_text": "नई दिल्ली: कृषि मंत्रालय की ताजा रिपोर्ट के अनुसार इस वर्ष खरीफ फसलों की बुवाई पिछले साल की तुलना में 6 प्रतिशत अधिक रही है। मौसम विभाग ने अगले सप्ताह सामान्य वर्षा का अनुमान जताया है।",
+    "english_text": null,
+    "brand": null,
+    "ocr_confidence": 0.96,
+    "png_path": "samples\\precomputed\\pages\\hindi_decoy_no_brand.png",
+    "pdf_path": "samples\\precomputed\\pdfs\\hindi_decoy_no_brand.pdf",
+    "annotated_path": "samples\\precomputed\\annotated\\hindi_decoy_no_brand_annotated.png",
+    "sha256": "54fc45e729d92782d4e42cbf51bcffc653d2368545559e6b2f37278c0da0d1d9",
+    "bbox_px": [
+      60,
+      180,
+      720,
+      600
+    ]
+  }
+]

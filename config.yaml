@@ -1,0 +1,69 @@
+# Regional Media Intelligence Agent Configuration
+
+app:
+  name: "Regional Media Intelligence Agent"
+  data_dir: "data"
+  db_path: "data/media_intel.db"
+
+publications:
+  - name: "Daily Thanthi"
+    language: "ta"
+    page_url: "https://dailyepaper.in/daily-thanthi-epaper-pdf/"
+    adapter: "dailyepaper"
+    reach_weight: 0.9
+  - name: "Dinamani"
+    language: "ta"
+    page_url: "https://dailyepaper.in/dinamani-epaper-pdf/"
+    adapter: "dailyepaper"
+    reach_weight: 0.7
+  - name: "Dainik Jagran"
+    language: "hi"
+    page_url: "https://dailyepaper.in/dainik-jagran-epaper-pdf/"
+    adapter: "dailyepaper"
+    reach_weight: 0.9
+  - name: "The Hindu"
+    language: "en"
+    page_url: "https://dailyepaper.in/the-hindu-pdf-newspaper-free-download/"
+    adapter: "dailyepaper"
+    reach_weight: 0.9
+
+watchlist:
+  - brand: "PayU"
+    aliases:
+      - "PayU"
+      - "पेयू"
+      - "பேயூ"
+  - brand: "Zomato"
+    aliases:
+      - "Zomato"
+      - "ज़ोमैटो"
+      - "சொமேட்டோ"
+  - brand: "HDFC Bank"
+    aliases:
+      - "HDFC Bank"
+      - "एचडीएफसी बैंक"
+      - "எச்டிஎஃப்சி வங்கி"
+
+ocr:
+  engine: "auto"  # unlimited_ocr2 | tesseract | auto
+  model_name: "baidu/Unlimited-OCR-2"
+  tesseract_langs: "hin+tam+eng"
+  dpi: 200
+
+llm:
+  provider: "gemini"
+  model: "gemini-3.5-flash-lite"
+  max_tokens: 2048
+
+thresholds:
+  review_confidence: 0.90
+  fuzzy_match: 85
+
+scoring:
+  weights:
+    severity: 30
+    sentiment: 25
+    reach: 20
+    topic_risk: 15
+    confidence: 10
+  crisis_threshold: 70
